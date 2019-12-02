@@ -1,5 +1,3 @@
-Read 01:
-
 Responsive web design: is the practice of building a website suitable to work on every device and screen size. (very similar to adaptive web design)
 
 RWD broken into 3 main components:
