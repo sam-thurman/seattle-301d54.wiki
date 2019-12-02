@@ -18,5 +18,6 @@ SMACSS method categories:
 base- default rules
 layout - general rules for major sections of our document
 modules - rules that target smaller reusable pieces
+    -id's/classes go here
 state - rules that are meant for providing styling for different app states ( hovering, visited link etc. )
 theme - rules for general look and feel for our entire site
