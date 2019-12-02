@@ -13,3 +13,10 @@ Clear (float’s sister property)- has 4 values:
 	-both which clears floats coming from either side
 	- left and right can be used to clear the float from one direction respectively
 	- none which is usually unnecessary unless removing a clear value from a cascade
+
+SMACSS method categories:
+base- default rules
+layout - general rules for major sections of our document
+modules - rules that target smaller reusable pieces
+state - rules that are meant for providing styling for different app states ( hovering, visited link etc. )
+theme - rules for general look and feel for our entire site
