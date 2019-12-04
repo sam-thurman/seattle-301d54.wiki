@@ -15,8 +15,15 @@
 * Block helpers are just like the regular ones, but they have an opening and a closing tag
 * - these helpers can modify the HTML and content they are wrapped around
 
-**flexbox**
+### Flexbox
+**properties for the parent (flex container)**
 * `display` defines a flex container (inline or block) and enables a flex context for all its direct children
  `.container {
   display: flex; /* or inline-flex */
 }`
+* `flex-direction` establishes the main-axis, thus defining the direction flex items are placed in the flex container
+`.container {
+  flex-direction: row | row-reverse | column | column-reverse;
+}`
+* 
+
