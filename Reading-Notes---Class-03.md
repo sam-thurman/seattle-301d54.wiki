@@ -25,5 +25,6 @@
 `.container {
   flex-direction: row | row-reverse | column | column-reverse;
 }`
-* 
-
+* By default, flex items will all try to fit onto one line. You can change that and allow the items to wrap as needed with `flex-wrap`
+* `justify-content`  defines the alignment along the main axis.
+* `align-items` defines the default behavior for how flex items are laid out along the cross axis on the current line. Think of it as the justify-content version for the cross axis (perpendicular to the main-axis).
