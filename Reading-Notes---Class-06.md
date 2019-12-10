@@ -1,0 +1,1 @@
+these are notes for class 6
