@@ -20,3 +20,4 @@
 * `CREATE UNIQUE INDEX index_name ON table_name (column_name_1, column_name_2, ...)` Create a unique index (CREATE UNIQUE INDEX PersonIndex ON Person (LastName DESC))
 * `DROP INDEX table_name.index_name` Delete a index (DROP INDEX Person.PersonIndex)
 
+[MORE CHEATSHEET ON SQL](http://www.cheat-sheets.org/sites/sql.su/)
